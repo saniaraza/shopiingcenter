@@ -35,4 +35,4 @@ The frontend of the Shopping Center website has been developed using HTML, CSS, 
 - Online payment integration
 
 ## Developed By
-Shopping Center Website Project
+Shopping Center Website Project 
